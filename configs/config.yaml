@@ -1,0 +1,28 @@
+# Configuración general del proyecto
+proyecto:
+  nombre: "CV01 - Clasificación de imágenes"
+  semilla: 42
+
+# Dataset
+datos:
+  nombre: "Oxford-IIIT Pet Dataset"
+  directorio: "data"
+  tamano_imagen: 224
+  porcentaje_validacion: 0.15
+  porcentaje_test: 0.15
+
+# Entrenamiento
+entrenamiento:
+  batch_size: 32
+  epochs: 20
+  learning_rate: 0.001
+  num_workers: 0
+
+# Modelo
+modelo:
+  arquitectura: "custom_cnn"
+  num_clases: 37
+
+# Hardware
+hardware:
+  dispositivo: "auto"
